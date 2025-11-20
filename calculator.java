@@ -21,7 +21,7 @@ public class calculator
     System.out.println("Enter the second Number=");
     int second_num = sc.nextInt();
     
-    int result = (operation = "+")?first_num+second_num:(operation = "-")?first_num-second_num:(operation="*")?first_num*second_num:(operation = "/")?first_num/second_num:0;
+    int result = (operation == "+")?first_num+second_num:(operation == "-")?first_num-second_num:(operation=="*")?first_num*second_num:(operation == "/")?first_num/second_num: 0;
     
     System.out.println(result);
     
